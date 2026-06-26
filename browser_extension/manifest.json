@@ -1,0 +1,23 @@
+{
+    "manifest_version":3,
+    "version":"1.0",
+    "name":"PMTAD",
+    "description":"(PMT Ad Destroyer) Blocks PMT Side ads. Deletes them on load.",
+    "browser_specific_settings":{
+        "gecko":{
+            "id":"fake@email.address",
+            "data_collection_permissions":{
+                "required":["none"]
+            }
+        }
+    },
+    "icons":{
+        "48":"icons/new.png"
+    },
+    "content_scripts":[
+        {
+            "matches":["*://*.physicsandmathstutor.com/*"],
+            "js":["main.js"]
+        }
+    ]
+}
