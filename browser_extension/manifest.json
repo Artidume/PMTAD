@@ -12,7 +12,7 @@
         }
     },
     "icons":{
-        "48":"icons/new.png"
+        "48":"icons/icon-48.png"
     },
     "content_scripts":[
         {
